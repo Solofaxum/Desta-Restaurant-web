@@ -1,0 +1,12 @@
+{
+  "name": "desta-dallas-restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual Desta Dallas restaurant website demo",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
